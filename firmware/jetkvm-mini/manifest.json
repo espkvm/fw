@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "jetkvm-mini",
+  "file": "espkvm-v.0.96.0-jetkvm-mini.bin",
+  "size": 2826880,
+  "sha256": "bbfa6fee8da1d90de52f7a4c387f5952a1d02a983c2072e7eb79a2647a21fb2a",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

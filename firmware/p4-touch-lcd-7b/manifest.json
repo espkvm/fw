@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "p4-touch-lcd-7b",
+  "file": "espkvm-v.0.96.0-p4-touch-lcd-7b.bin",
+  "size": 2852768,
+  "sha256": "45af31a2e75f6fd2a7f37dfae0c168562aff7755bfc7c7f6ff342763fba4ca1b",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

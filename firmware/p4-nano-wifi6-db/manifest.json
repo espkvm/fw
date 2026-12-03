@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "p4-nano-wifi6-db",
+  "file": "espkvm-v.0.96.0-p4-nano-wifi6-db.bin",
+  "size": 2900704,
+  "sha256": "f7f2572281cc6b380153935c94a4d9a8a56d04d5256c0dfb8635a451c6793d29",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

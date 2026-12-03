@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "firebeetle2-p4",
+  "file": "espkvm-v.0.96.0-firebeetle2-p4.bin",
+  "size": 2810656,
+  "sha256": "96587c1c25b512d91af4eac31411c3b088f05114719ced6f57eb5303db8e0d0d",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

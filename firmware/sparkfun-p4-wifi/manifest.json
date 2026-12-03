@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "sparkfun-p4-wifi",
+  "file": "espkvm-v.0.96.0-sparkfun-p4-wifi.bin",
+  "size": 2812080,
+  "sha256": "97d0bf195f2924156516c5f6319482ef01b168088f0ac08f87a23ed9223a7482",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

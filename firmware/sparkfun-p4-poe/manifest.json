@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "sparkfun-p4-poe",
+  "file": "espkvm-v.0.96.0-sparkfun-p4-poe.bin",
+  "size": 2682304,
+  "sha256": "46ac17630d7ba96408e3355c386051a48024c897894eff24f11ac80308478d24",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

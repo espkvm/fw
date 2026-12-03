@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "p4-wifi6-db",
+  "file": "espkvm-v.0.96.0-p4-wifi6-db.bin",
+  "size": 2853968,
+  "sha256": "7ba959d462ad931e86ae1faa335d45120b17fd0333fb32d4de2ac995c30ba3ff",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

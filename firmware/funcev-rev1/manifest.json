@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "funcev-rev1",
+  "file": "espkvm-v.0.96.0-funcev-rev1.bin",
+  "size": 2899680,
+  "sha256": "e76ed171d2220efe329e01da9208f6a1416a5cdd878ba8347f43f189f0162303",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

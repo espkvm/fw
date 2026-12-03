@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "p4-module-devkit-rev3",
+  "file": "espkvm-v.0.96.0-p4-module-devkit-rev3.bin",
+  "size": 2900464,
+  "sha256": "2e9b55d68a192b4dddbf0256418824ebdf44e6799372952c2a1eec1214e81191",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

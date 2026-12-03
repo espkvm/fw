@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "viewe-p4-pi",
+  "file": "espkvm-v.0.96.0-viewe-p4-pi.bin",
+  "size": 2899792,
+  "sha256": "b887f3506107a559db304375a68b3e59043f03190f722e18f769e1f8699d4097",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}

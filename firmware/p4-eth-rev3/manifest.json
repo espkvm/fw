@@ -1,0 +1,9 @@
+{
+  "version": "v.0.96.0",
+  "board": "p4-eth-rev3",
+  "file": "espkvm-v.0.96.0-p4-eth-rev3.bin",
+  "size": 2724528,
+  "sha256": "e1095e9397ecc74bd67013f29e42064c75efad3d6a8dfa44ae0d76f6d2e1a89d",
+  "released": "2026-12-03T23:27:47Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.96.0"
+}
