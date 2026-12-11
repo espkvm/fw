@@ -1,0 +1,10 @@
+{
+  "version": "v.0.98.1",
+  "board": "p4-guition",
+  "ask": "fps",
+  "file": "espkvm-v.0.98.1-p4-guition.bin",
+  "size": 2929344,
+  "sha256": "ab89e9997c37f1e86d284e7ad24aebee3d5bb852310d40dc65b3b723ed537a58",
+  "released": "2026-12-11T21:52:40Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.98.1"
+}

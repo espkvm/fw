@@ -1,0 +1,10 @@
+{
+  "version": "v.0.98.1",
+  "board": "p4-nano-wifi6-db",
+  "ask": "fps",
+  "file": "espkvm-v.0.98.1-p4-nano-wifi6-db.bin",
+  "size": 2931184,
+  "sha256": "cbc14114acb09382ea64bddca4fb76536248a1109174aec14454d7e86a1336e2",
+  "released": "2026-12-11T21:52:40Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.98.1"
+}

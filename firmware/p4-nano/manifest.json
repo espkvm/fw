@@ -1,0 +1,10 @@
+{
+  "version": "v.0.98.1",
+  "board": "p4-nano",
+  "ask": "fps",
+  "file": "espkvm-v.0.98.1-p4-nano.bin",
+  "size": 2929680,
+  "sha256": "a4bdaa8ee7dd3ee062b2526e046633405661c7e2a44ab67ec7908b10633a1a5b",
+  "released": "2026-12-11T21:52:40Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.98.1"
+}
