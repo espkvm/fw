@@ -1,0 +1,10 @@
+{
+  "version": "v.0.99.4",
+  "board": "p4-module-devkit",
+  "ask": "fps",
+  "file": "espkvm-v.0.99.4-p4-module-devkit.bin",
+  "size": 3093408,
+  "sha256": "e202bbf9d0fdb34f0219149c40acd071d0b793ce6ed0c1ece0fa04539b1fd118",
+  "released": "2026-12-17T00:11:30Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.99.4"
+}

@@ -1,0 +1,10 @@
+{
+  "version": "v.0.99.4",
+  "board": "p4-poe-db",
+  "ask": "untested",
+  "file": "espkvm-v.0.99.4-p4-poe-db.bin",
+  "size": 3094416,
+  "sha256": "85643e1948081cf977a41d5cf62d2ce390d7d36188f8109f3f9ad878ac9eef67",
+  "released": "2026-12-17T00:11:30Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.99.4"
+}

@@ -1,0 +1,10 @@
+{
+  "version": "v.0.99.4",
+  "board": "m5-poe-p4x",
+  "ask": "untested",
+  "file": "espkvm-v.0.99.4-m5-poe-p4x.bin",
+  "size": 2876224,
+  "sha256": "aea520ace4f111fd15aa191bb77842ce87e2c776bdab95be230b4a9a15bd23b0",
+  "released": "2026-12-17T00:11:30Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.99.4"
+}

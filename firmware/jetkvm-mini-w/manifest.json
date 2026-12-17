@@ -1,0 +1,10 @@
+{
+  "version": "v.0.99.4",
+  "board": "jetkvm-mini-w",
+  "ask": "fps",
+  "file": "espkvm-v.0.99.4-jetkvm-mini-w.bin",
+  "size": 3005456,
+  "sha256": "2fc66f9a0fe2cef60c8ddac0ba1372fb68cb1bebf3f3a8da2cebfb226dcce38a",
+  "released": "2026-12-17T00:11:30Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.99.4"
+}

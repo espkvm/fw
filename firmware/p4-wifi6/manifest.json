@@ -1,0 +1,10 @@
+{
+  "version": "v.0.99.4",
+  "board": "p4-wifi6",
+  "ask": "fps",
+  "file": "espkvm-v.0.99.4-p4-wifi6.bin",
+  "size": 3046704,
+  "sha256": "80c4e74eeef6c15e99332ecf5723af9b9063f228c16b689b5809552adc8dd570",
+  "released": "2026-12-17T00:11:30Z",
+  "notes": "https://github.com/espkvm/espkvm/releases/tag/v.0.99.4"
+}
